@@ -5,7 +5,6 @@
 
 ### 🚀 About me
 
-- 🛍️ Currently building **[NepalNest](https://github.com/sarwansubedi/NepalNest)**, an e-commerce app that connects customers with Nepali artisans and sellers
 - 📱 Mobile & web: **Flutter / Dart**
 - ⚙️ Back end: **Django REST Framework, PostgreSQL**
 - 🌱 Always learning: clean architecture, APIs and payment integrations
